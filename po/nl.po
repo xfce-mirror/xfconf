@@ -35,7 +35,7 @@ msgstr "Kon geen ResetProperty DBus call maken"
 #: xfconfd/xfconf-backend-perchannel-xml.c:266
 #, c-format
 msgid "Unable to create configuration directory \"%s\""
-msgstr "Kan configuratiemap '%s' niet aanmaken"
+msgstr "Kan instellingenmap '%s' niet aanmaken"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:311 xfconfd/xfconf-daemon.c:156
 #, c-format
