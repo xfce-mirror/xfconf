@@ -34,7 +34,7 @@ msgstr "Neizdevās veikt ResetProperty D-Bus izsaukumu"
 #: xfconfd/xfconf-backend-perchannel-xml.c:266
 #, c-format
 msgid "Unable to create configuration directory \"%s\""
-msgstr "Neizdevās izveidot konfigurācijas direktoriju „%s”"
+msgstr "Neizdevās izveidot konfigurācijas mapi „%s”"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:311 xfconfd/xfconf-daemon.c:156
 #, c-format
@@ -268,13 +268,13 @@ msgstr "Uzskaitīt tipus, ko var norādīt ar opciju --type"
 msgid ""
 "Export all or part of the settings to an optional file or standard output, "
 "in a format suitable for the --import option"
-msgstr "Eksportēt visus iestatījumus vai to daļu norādītā failā vai standarta izvadē opcijai --import piemērotā formātā"
+msgstr "Eksportēt visus iestatījumus vai to daļu norādītā datnē vai standarta izvadē opcijai --import piemērotā formātā"
 
 #: xfconf-query/main.c:570
 msgid ""
 "Import settings exported using the --export option from an optional file or "
 "standard input"
-msgstr "Importēt ar opciju --export eksportētus iestatījumus no norādīta faila vai standarta ievades"
+msgstr "Importēt ar opciju --export eksportētus iestatījumus no norādītas datnes vai standarta ievades"
 
 #: xfconf-query/main.c:574
 msgid "Create a new property if it does not already exist"
