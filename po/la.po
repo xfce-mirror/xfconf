@@ -1,0 +1,385 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfconf.master package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfconf\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-06-02 13:02+0200\n"
+"PO-Revision-Date: 2013-07-02 20:48+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfconf/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: xfconf/xfconf-cache.c:831 xfconfd/xfconf-backend-perchannel-xml.c:382
+#: xfconfd/xfconf-backend-perchannel-xml.c:467
+#: xfconfd/xfconf-backend-perchannel-xml.c:631
+#: xfconfd/xfconf-backend-perchannel-xml.c:653 xfconf-query/main.c:710
+#, c-format
+msgid "Property \"%s\" does not exist on channel \"%s\""
+msgstr "Proprietās \"%s\" in grege optiōnum \"%s\" nōn exsistit"
+
+#: xfconf/xfconf-cache.c:1056
+msgid "Failed to make ResetProperty DBus call"
+msgstr "ResetProperty per DBus vocāre nōn potuit"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:266
+#, c-format
+msgid "Unable to create configuration directory \"%s\""
+msgstr "Directōrium optiōnum \"%s\" creāre nōn potuit"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:311 xfconfd/xfconf-daemon.c:156
+#, c-format
+msgid "Permission denied while modifying property \"%s\" on channel \"%s\""
+msgstr "Proprietātem \"%s\" in grege optiōnum \"%s\" mūtāre nōn licet"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:597
+#, c-format
+msgid "Unable to remove channel \"%s\": %s"
+msgstr "Gregem optiōnum \"%s\" removēre nōn potuit: %s"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1314
+#, c-format
+msgid "Invalid type for <property>: \"%s\""
+msgstr "Genus invalidum prō <property>: \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1331
+#: xfconfd/xfconf-backend-perchannel-xml.c:1409
+#, c-format
+msgid "Unable to parse value of type \"%s\" from \"%s\""
+msgstr "Valōrem generis \"%s\" ex \"%s\" legere nōn potuit"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1389
+msgid "The type attribute of <value> cannot be an array"
+msgstr "Attribūtum \"type\" elementī <value> seriēs esse nōn potest"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1398
+#, c-format
+msgid "Invalid type for <value>: \"%s\""
+msgstr "Genus invalidum prō <value>: \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1677
+#: xfconfd/xfconf-backend-perchannel-xml.c:1940
+#, c-format
+msgid "Channel \"%s\" does not exist"
+msgstr "Grex optiōnum \"%s\" nōn exsistit"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:2011
+#, c-format
+msgid "Unable to write channel \"%s\": %s"
+msgstr "Gregem optiōnum \"%s\" scrībere nōn potuit: %s"
+
+#: xfconfd/xfconf-backend-factory.c:74
+#, c-format
+msgid "Unable to find Xfconf backend of type \"%s\""
+msgstr "Partem internam Xfconf generis \"%s\" invenīre nōn potuit"
+
+#: xfconfd/xfconf-backend.c:93
+msgid "Property names must start with a '/' character"
+msgstr "Nōmina proprietātum cum signō '/' incipere dēbent"
+
+#: xfconfd/xfconf-backend.c:102
+msgid "The root element ('/') is not a valid property name"
+msgstr "Elementum rādīcis ('/') nōn est nōmen proprietātis validum"
+
+#: xfconfd/xfconf-backend.c:117
+msgid ""
+"Property names can only include the ASCII characters A-Z, a-z, 0-9, '_', "
+"'-', ':', '.', ',', '[', ']', '{', '}', '<' and '>', as well as '/' as a "
+"separator"
+msgstr "Nōmina proprietātum tantum haec signa ASCII continēre possunt: A-Z, a-z, 0-9, '_', '-', ':', '.', ',', '[', ']', '{', '}', '<' et '>', atque '/' ut sēparātōrem"
+
+#: xfconfd/xfconf-backend.c:126
+msgid "Property names cannot have two or more consecutive '/' characters"
+msgstr "Nōmina proprietātum '//' continēre nōn possunt"
+
+#: xfconfd/xfconf-backend.c:137
+msgid "Property names cannot end with a '/' character"
+msgstr "Nōmina proprietātum cum signō '/' finīrī nōn possunt"
+
+#: xfconfd/xfconf-backend.c:154
+msgid "Channel name cannot be an empty string"
+msgstr "Nōmen gregis optiōnum vacuum esse nōn potest"
+
+#: xfconfd/xfconf-backend.c:169
+msgid ""
+"Channel names can only include the ASCII characters A-Z, a-z, 0-9, '{', '}',"
+" '|', ']', '[', ':', ',', '.', '_', and '-'"
+msgstr "Nōmina gregum optiōnum tantum signa ASCII A-Z, a-z, 0-9, '{', '}', '|', ']', '[', ':', ',', '.', '_', et '-' continēre possunt."
+
+#: xfconfd/xfconf-backend.c:402
+msgid ""
+"The property name can only be empty or \"/\" if a recursive reset was "
+"specified"
+msgstr "Nōmen proprietātis vacuum aut \"/\" esse nōn potest nisi restitūtiō recursīva praescrīpta est"
+
+#: xfconfd/main.c:148
+msgid "Prints the xfconfd version."
+msgstr "Ostende versiōnem xfconfd."
+
+#: xfconfd/main.c:150
+msgid ""
+"Configuration backends to use.  The first backend specified is opened "
+"read/write; the others, read-only."
+msgstr "Partēs internae optiōnum adhibendae. Prīma pars interna praescrīpta ad legendum et scrībendum aperītur; cēterae tantum ad legendum."
+
+#: xfconfd/main.c:154
+msgid "Fork into background after starting; only useful for testing purposes"
+msgstr "Post initium in īma mittere, tantum ad probandum ūtile"
+
+#: xfconfd/main.c:174
+msgid "Xfce Configuration Daemon"
+msgstr "Minister optiōnum Xfce"
+
+#: xfconfd/main.c:179
+msgid "Xfce configuration daemon"
+msgstr "Minister optiōnum Xfce"
+
+#: xfconfd/main.c:181
+msgid "Report bugs to http://bugs.xfce.org/\n"
+msgstr "Vitia ad http://bugs.xfce.org/ nūntiā\n"
+
+#: xfconfd/main.c:184
+#, c-format
+msgid "Error parsing options: %s\n"
+msgstr "Error in optiōnibus legendīs: %s\n"
+
+#: xfconfd/xfconf-daemon.c:207
+#, c-format
+msgid "GType transformation failed \"%s\""
+msgstr "GType convertere nōn potuit \"%s\""
+
+#: xfconfd/xfconf-daemon.c:475
+msgid "No backends could be started"
+msgstr "Nūllam partem internam incipere potuit"
+
+#. TRANSLATORS: This refers to: "A property has been set"
+#: xfconf-query/main.c:123
+msgid "set"
+msgstr "constitūta"
+
+#. TRANSLATORS: This refers to: "A property has been reset"
+#: xfconf-query/main.c:138
+msgid "reset"
+msgstr "restitūta"
+
+#: xfconf-query/main.c:238
+msgid "Possible types:"
+msgstr "Genera possibilia:"
+
+#: xfconf-query/main.c:355
+#, c-format
+msgid "Failed to write contents: %s"
+msgstr "Contenta scrībere nōn potuit: %s"
+
+#: xfconf-query/main.c:390
+#, c-format
+msgid "Aborted on line %d: corrupted format"
+msgstr "In līneā %d intermissum est: forma corrupta"
+
+#: xfconf-query/main.c:407 xfconf-query/main.c:438
+#, c-format
+msgid "Aborted on line %d: wrong type %s"
+msgstr "In līneā %d intermissum est: genus prāvum %s"
+
+#: xfconf-query/main.c:416 xfconf-query/main.c:446
+#, c-format
+msgid "Aborted on line %d: type and value do not match"
+msgstr "In līneā %d intermissum est: valor generī nōn congruit"
+
+#: xfconf-query/main.c:423 xfconf-query/main.c:462
+#, c-format
+msgid "Aborted on line %d: duplicate property %s"
+msgstr "In līneā %d intermissum est: proprietās repetīta %s"
+
+#: xfconf-query/main.c:489
+#, c-format
+msgid "Failed to read contents: %s"
+msgstr "Contenta legere nōn potuit: %s"
+
+#: xfconf-query/main.c:515
+#, c-format
+msgid "Failed to set property %s in channel %s"
+msgstr "Proprietātem %s in grege optiōnum %s constituere nōn potuit"
+
+#: xfconf-query/main.c:528
+msgid "Version information"
+msgstr "Notitiae dē versiōne"
+
+#: xfconf-query/main.c:531
+msgid "The channel to query/modify"
+msgstr "Grex optiōnum quaerendus/mūtandus"
+
+#: xfconf-query/main.c:534
+msgid "The property to query/modify"
+msgstr "Proprietās quaerenda/mūtanda"
+
+#: xfconf-query/main.c:537
+msgid "The new value to set for the property (multiple uses for an array)"
+msgstr "Novus valor proprietātis constituendus (plūriēs adhibe prō seriē)"
+
+#: xfconf-query/main.c:540
+msgid "List properties (or channels if -c is not specified)"
+msgstr "Ēnumerā proprietātēs (aut gregēs optiōnum, nisi -c praescrīptum est)"
+
+#: xfconf-query/main.c:543
+msgid ""
+"Print also the value in combination with -l or -m (use twice to print also "
+"the type)"
+msgstr "Ostende quoque valōrem cum -l aut -m (adhibe bis ut etiam genus ostendās)"
+
+#: xfconf-query/main.c:546
+msgid "Specify the property value type (multiple uses for an array)"
+msgstr "Praescrībe genus valōris proprietātis (plūriēs adhibe prō seriē)"
+
+#: xfconf-query/main.c:549
+msgid "Reset property"
+msgstr "Restitue proprietātem"
+
+#: xfconf-query/main.c:552
+msgid "Recursive (use with -r)"
+msgstr "Recursīvē (adhibe cum -r)"
+
+#: xfconf-query/main.c:555
+msgid "Force array even if only one element"
+msgstr "Creā seriem etiam sī ūnum tantum elementum adest"
+
+#: xfconf-query/main.c:558
+msgid "Invert an existing boolean property"
+msgstr "Inverte valōrem proprietātis Boolēānae quae iam adest"
+
+#: xfconf-query/main.c:561
+msgid "Monitor a channel for property changes"
+msgstr "Spectā gregem optiōnum ut mūtātiōnēs proprietātum videās"
+
+#: xfconf-query/main.c:564
+msgid "List types that can be specified using the --type option"
+msgstr "Ēnumerā genera quae per optiōnem --type praescrībere potes"
+
+#: xfconf-query/main.c:567
+msgid ""
+"Export all or part of the settings to an optional file or standard output, "
+"in a format suitable for the --import option"
+msgstr "Exportā omnēs optiōnēs aut partem eārum ad plicam ad arbitrium aut ad exitum ordinārium, in formā aptā ad optiōnem --import"
+
+#: xfconf-query/main.c:570
+msgid ""
+"Import settings exported using the --export option from an optional file or "
+"standard input"
+msgstr "Importā optiōnēs per optiōnem --export exportātās ex plicā ad arbitrium aut ex ingressū ordināriō"
+
+#: xfconf-query/main.c:574
+msgid "Create a new property if it does not already exist"
+msgstr "Creā novam proprietātem sī nōndum adest"
+
+#: xfconf-query/main.c:589
+msgid "- Xfconf commandline utility"
+msgstr "- Instrūmentum līneae mandātōrum Xfconf"
+
+#: xfconf-query/main.c:593
+#, c-format
+msgid "Option parsing failed: %s"
+msgstr "Optiōnēs legere nōn potuit: %s"
+
+#: xfconf-query/main.c:604
+msgid "The Xfce development team. All rights reserved."
+msgstr "Grex Xfce quī programmata creat. Omnia iūra reservāta sunt."
+
+#: xfconf-query/main.c:605
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Quaesō, vitia ad <%s> nūntiā."
+
+#: xfconf-query/main.c:618
+msgid "No property specified"
+msgstr "Nūlla proprietās praescrīpta est"
+
+#: xfconf-query/main.c:623
+msgid "The property name should start with '/'"
+msgstr "Nōmen proprietātis cum signō '/' incipere dēbet"
+
+#: xfconf-query/main.c:628
+msgid "--set and --reset options can not be used together"
+msgstr "Optiōnēs --set et --reset simul adhibēre nōn potes"
+
+#: xfconf-query/main.c:633
+msgid "--set and --reset options can not be used together with --list"
+msgstr "Optiōnem --list neque cum --set neque cum --reset adhibēre potes"
+
+#: xfconf-query/main.c:638
+msgid "--export and --import options can not be used together"
+msgstr "Optiōnēs --export et --import simul adhibēre nōn potes"
+
+#: xfconf-query/main.c:647
+#, c-format
+msgid "Failed to init libxfconf: %s"
+msgstr "libxfconf initiāre nōn potuit: %s"
+
+#: xfconf-query/main.c:669
+msgid "Channels:"
+msgstr "Gregēs optiōnum:"
+
+#: xfconf-query/main.c:693
+#, c-format
+msgid "Start monitoring channel \"%s\":"
+msgstr "Incipe spectāre gregem optiōnum \"%s\":"
+
+#: xfconf-query/main.c:722 xfconf-query/main.c:826 xfconf-query/main.c:892
+msgid "Failed to set property"
+msgstr "Proprietātem constituere nōn potuit"
+
+#: xfconf-query/main.c:725
+msgid "--toggle only works with boolean values"
+msgstr "--toggle tantum valōrēs Boolēānōs accipit"
+
+#: xfconf-query/main.c:735 xfconf-query/main.c:737 xfconf-query/main.c:755
+#: xfconf-query/main.c:757
+msgid "(unknown)"
+msgstr "(Ignōtus)"
+
+#: xfconf-query/main.c:745
+#, c-format
+msgid "Value is an array with %d items:"
+msgstr "Valor est seriēs cum %d elementīs:"
+
+#: xfconf-query/main.c:770
+msgid "When creating a new property, the value type must be specified"
+msgstr "Cum novam proprietātem creās, genus valōris praescrībere dēbēs"
+
+#: xfconf-query/main.c:780
+msgid "Failed to get the existing type for the value"
+msgstr "Genus valōris quod iam adest legere nōn potuit"
+
+#: xfconf-query/main.c:799
+msgid "Unable to determine the type of the value"
+msgstr "Genus valōris cognōscere nōn potuit"
+
+#: xfconf-query/main.c:806
+msgid "A value type must be specified to change an array into a single value"
+msgstr "Genus valōris praescrībere dēbēs ut seriem in ūnum valōrem mūtēs"
+
+#: xfconf-query/main.c:818 xfconf-query/main.c:875
+#, c-format
+msgid "Unable to convert \"%s\" to type \"%s\""
+msgstr "\"%s\" in genus \"%s\" convertere nōn potuit"
+
+#: xfconf-query/main.c:846
+#, c-format
+msgid "There are %d new values, but only %d types could be determined"
+msgstr "%d novī valōrēs sunt, sed tantum %d genera cognōscī potuērunt"
+
+#: xfconf-query/main.c:866
+#, c-format
+msgid "Unable to determine type of value at index %d"
+msgstr "Genus valōris in indice %d cognōscere nōn potuit"
+
+#: xfconf-query/main.c:917
+#, c-format
+msgid "Channel \"%s\" contains no properties"
+msgstr "Grex optiōnum \"%s\" nūllās proprietātēs habet"
