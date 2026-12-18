@@ -101,7 +101,7 @@ msgstr "Nōmina proprietātum '//' continēre nōn possunt"
 
 #: xfconfd/xfconf-backend.c:137
 msgid "Property names cannot end with a '/' character"
-msgstr "Nōmina proprietātum cum signō '/' finīrī nōn possunt"
+msgstr "Nōmina proprietātum signō '/' terminārī nōn possunt"
 
 #: xfconfd/xfconf-backend.c:154
 msgid "Channel name cannot be an empty string"
@@ -131,19 +131,19 @@ msgstr "Partēs internae optiōnum adhibendae. Prīma pars interna praescrīpta 
 
 #: xfconfd/main.c:154
 msgid "Fork into background after starting; only useful for testing purposes"
-msgstr "Post initium in īma mittere, tantum ad probandum ūtile"
+msgstr "Post initium in occultō operāre; tantum ad probandum ūtile"
 
 #: xfconfd/main.c:174
 msgid "Xfce Configuration Daemon"
-msgstr "Minister optiōnum Xfce"
+msgstr "Daemōn optiōnum Xfce"
 
 #: xfconfd/main.c:179
 msgid "Xfce configuration daemon"
-msgstr "Minister optiōnum Xfce"
+msgstr "Daemōn optiōnum Xfce"
 
 #: xfconfd/main.c:181
 msgid "Report bugs to http://bugs.xfce.org/\n"
-msgstr "Vitia ad http://bugs.xfce.org/ nūntiā\n"
+msgstr "Menda ad http://bugs.xfce.org/ nūntiā\n"
 
 #: xfconfd/main.c:184
 #, c-format
@@ -181,7 +181,7 @@ msgstr "Contenta scrībere nōn potuit: %s"
 #: xfconf-query/main.c:390
 #, c-format
 msgid "Aborted on line %d: corrupted format"
-msgstr "In līneā %d intermissum est: forma corrupta"
+msgstr "In līneā %d intermissum est: fōrma corrupta"
 
 #: xfconf-query/main.c:407 xfconf-query/main.c:438
 #, c-format
@@ -210,7 +210,7 @@ msgstr "Proprietātem %s in grege optiōnum %s constituere nōn potuit"
 
 #: xfconf-query/main.c:528
 msgid "Version information"
-msgstr "Notitiae dē versiōne"
+msgstr "Infōrmātiō dē versiōne"
 
 #: xfconf-query/main.c:531
 msgid "The channel to query/modify"
@@ -252,7 +252,7 @@ msgstr "Creā seriem etiam sī ūnum tantum elementum adest"
 
 #: xfconf-query/main.c:558
 msgid "Invert an existing boolean property"
-msgstr "Inverte valōrem proprietātis Boolēānae quae iam adest"
+msgstr "Inverte valōrem proprietātis generis Vērum/Falsum quae iam exsistit"
 
 #: xfconf-query/main.c:561
 msgid "Monitor a channel for property changes"
@@ -276,11 +276,11 @@ msgstr "Importā optiōnēs per optiōnem --export exportātās ex plicā ad arb
 
 #: xfconf-query/main.c:574
 msgid "Create a new property if it does not already exist"
-msgstr "Creā novam proprietātem sī nōndum adest"
+msgstr "Creā novam proprietātem sī nōndum exsistit"
 
 #: xfconf-query/main.c:589
 msgid "- Xfconf commandline utility"
-msgstr "- Instrūmentum līneae mandātōrum Xfconf"
+msgstr "- Īnstrūmentum līneae iussī Xfconf"
 
 #: xfconf-query/main.c:593
 #, c-format
@@ -289,12 +289,12 @@ msgstr "Optiōnēs legere nōn potuit: %s"
 
 #: xfconf-query/main.c:604
 msgid "The Xfce development team. All rights reserved."
-msgstr "Grex Xfce quī programmata creat. Omnia iūra reservāta sunt."
+msgstr "Grex programmātōrum Xfce. Omnia iūra reservāta sunt."
 
 #: xfconf-query/main.c:605
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Quaesō, vitia ad <%s> nūntiā."
+msgstr "Quaesō, menda ad <%s> nūntiā."
 
 #: xfconf-query/main.c:618
 msgid "No property specified"
@@ -336,7 +336,7 @@ msgstr "Proprietātem constituere nōn potuit"
 
 #: xfconf-query/main.c:725
 msgid "--toggle only works with boolean values"
-msgstr "--toggle tantum valōrēs Boolēānōs accipit"
+msgstr "--toggle tantum valōrēs generis Vērum/Falsum accipit"
 
 #: xfconf-query/main.c:735 xfconf-query/main.c:737 xfconf-query/main.c:755
 #: xfconf-query/main.c:757
