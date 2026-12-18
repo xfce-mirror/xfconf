@@ -24,101 +24,101 @@ msgstr ""
 #: xfconfd/xfconf-backend-perchannel-xml.c:653 xfconf-query/main.c:710
 #, c-format
 msgid "Property \"%s\" does not exist on channel \"%s\""
-msgstr "\"%s\" қасиеті \"%s\" арнасында жоқ болып тұр"
+msgstr "«%s» қасиеті «%s» арнасында жоқ"
 
 #: xfconf/xfconf-cache.c:1056
 msgid "Failed to make ResetProperty DBus call"
-msgstr "ResetProperty DBus шақыруы сәтсіз аяқталды"
+msgstr "DBus арқылы ResetProperty әдісін шақыру сәтсіз аяқталды"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:266
 #, c-format
 msgid "Unable to create configuration directory \"%s\""
-msgstr "\"%s\" баптаулар бумасын жасау мүмкін емес"
+msgstr "«%s» конфигурация бумасын жасау мүмкін емес"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:311 xfconfd/xfconf-daemon.c:156
 #, c-format
 msgid "Permission denied while modifying property \"%s\" on channel \"%s\""
-msgstr "\"%s\" қасиетін \"%s\" арнасында түзету үшін рұқсат жоқ"
+msgstr "«%s» қасиетін «%s» арнасында өзгертуге рұқсат берілмеді"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:597
 #, c-format
 msgid "Unable to remove channel \"%s\": %s"
-msgstr "\"%s\" арнасын өшіру мүмкін емес: %s"
+msgstr "«%s» арнасын өшіру мүмкін емес: %s"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:1314
 #, c-format
 msgid "Invalid type for <property>: \"%s\""
-msgstr "<property> үшін қате түрі: \"%s\""
+msgstr "<property> үшін жарамсыз түр: «%s»"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:1331
 #: xfconfd/xfconf-backend-perchannel-xml.c:1409
 #, c-format
 msgid "Unable to parse value of type \"%s\" from \"%s\""
-msgstr " \"%s\" түріндегі \"%s\" жерінен алынған мәнін өндеу мүмкін емес"
+msgstr "«%s» түріндегі мәнді «%s» ішінен талдау мүмкін емес"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:1389
 msgid "The type attribute of <value> cannot be an array"
-msgstr "<value> үшін түр атрибуты массив болуы мүмкін емес"
+msgstr "<value> элементінің type атрибуты массив бола алмайды"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:1398
 #, c-format
 msgid "Invalid type for <value>: \"%s\""
-msgstr "<value> үшін қате түрі: \"%s\""
+msgstr "<value> үшін жарамсыз түр: «%s»"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:1677
 #: xfconfd/xfconf-backend-perchannel-xml.c:1940
 #, c-format
 msgid "Channel \"%s\" does not exist"
-msgstr "\"%s\" арнасы жоқ болып тұр"
+msgstr "«%s» арнасы жоқ"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:2011
 #, c-format
 msgid "Unable to write channel \"%s\": %s"
-msgstr "\"%s\" арнасын жазу мүмкін емес: %s"
+msgstr "«%s» арнасын жазу мүмкін емес: %s"
 
 #: xfconfd/xfconf-backend-factory.c:74
 #, c-format
 msgid "Unable to find Xfconf backend of type \"%s\""
-msgstr "Xfconf үшін \"%s\" түріндегі бэкенд табу мүмкін емес"
+msgstr "«%s» түріндегі Xfconf бэкендін табу мүмкін емес"
 
 #: xfconfd/xfconf-backend.c:93
 msgid "Property names must start with a '/' character"
-msgstr "Қасиеттердің атаулары '/' таңбасынан басталуы керек"
+msgstr "Қасиет атауы '/' таңбасынан басталуы керек"
 
 #: xfconfd/xfconf-backend.c:102
 msgid "The root element ('/') is not a valid property name"
-msgstr "Түбірлік ('/') элементі  дұрыс қасиет аты емес"
+msgstr "Түбірлік элементті ('/') қасиет атауы ретінде қолдануға болмайды"
 
 #: xfconfd/xfconf-backend.c:117
 msgid ""
 "Property names can only include the ASCII characters A-Z, a-z, 0-9, '_', "
 "'-', ':', '.', ',', '[', ']', '{', '}', '<' and '>', as well as '/' as a "
 "separator"
-msgstr "Қасиеттің атында тек ASCII-дің таңбалары A-Z, a-z, 0-9, '_', '-', ':', '.', ',', '[', ']', '{', '}', '<' және '>', оған қоса ажыратқыш ретінде '/' таңбасы болуы мүмкін"
+msgstr "Қасиет атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, '_', '-', ':', '.', ',', '[', ']', '{', '}', '<' және '>'. Ажыратқыш ретінде '/' қолданылады"
 
 #: xfconfd/xfconf-backend.c:126
 msgid "Property names cannot have two or more consecutive '/' characters"
-msgstr "Қасиет аттарында қатар тұрған екі немесе одан да көп '/' таңбалары болмауы керек"
+msgstr "Қасиет атауында екі немесе одан көп '/' таңбасы қатар келмеуі керек"
 
 #: xfconfd/xfconf-backend.c:137
 msgid "Property names cannot end with a '/' character"
-msgstr "Қасиеттің аты '/' таңбасымен аяқталмауы тиіс"
+msgstr "Қасиет атауы '/' таңбасымен аяқталмауы керек"
 
 #: xfconfd/xfconf-backend.c:154
 msgid "Channel name cannot be an empty string"
-msgstr "Арнаның аты бос жол бола алмайды"
+msgstr "Арна атауы бос жол бола алмайды"
 
 #: xfconfd/xfconf-backend.c:169
 msgid ""
 "Channel names can only include the ASCII characters A-Z, a-z, 0-9, '{', '}',"
 " '|', ']', '[', ':', ',', '.', '_', and '-'"
-msgstr "Арналардың аттарында тек ASCII таңбалары A-Z, a-z, 0-9, '{', '}', '|', ']', '[', ':', ',', '.', '_', және '-' болуы мүмкін"
+msgstr "Арна атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, '{', '}', '|', ']', '[', ':', ',', '.', '_' және '-'"
 
 #: xfconfd/xfconf-backend.c:402
 msgid ""
 "The property name can only be empty or \"/\" if a recursive reset was "
 "specified"
-msgstr "Қасиеттің аты бос немесе \"/\" болудың шарты - тек рекурсивті тастау орнатылған кезде"
+msgstr "Қасиет атауы тек рекурсивті түрде бастапқы күйге келтіру таңдалғанда ғана бос немесе \"/\" бола алады"
 
 #: xfconfd/main.c:148
 msgid "Prints the xfconfd version."
@@ -128,37 +128,37 @@ msgstr "Экранға xfconfd нұсқасын шығарады."
 msgid ""
 "Configuration backends to use.  The first backend specified is opened "
 "read/write; the others, read-only."
-msgstr "Қолдану үшін бэкендтерді баптау. Біріншісі оқу/жазу үшін; қалғандары тек оқу үшін."
+msgstr "Қолданылатын конфигурация бэкендтері. Бірінші көрсетілген бэкенд оқу және жазу үшін, қалғандары тек оқу үшін ашылады."
 
 #: xfconfd/main.c:154
 msgid "Fork into background after starting; only useful for testing purposes"
-msgstr "Қосылудан кейін фонда жұмыс істеу; тек сынау мақсатымен қолданылу керек"
+msgstr "Іске қосылғаннан кейін фондық процесс жасау (тек сынау үшін)"
 
 #: xfconfd/main.c:174
 msgid "Xfce Configuration Daemon"
-msgstr "Xfce баптаулар қызметі"
+msgstr "Xfce конфигурация қызметі"
 
 #: xfconfd/main.c:179
 msgid "Xfce configuration daemon"
-msgstr "Xfce баптаулар қызметі"
+msgstr "Xfce конфигурация қызметі"
 
 #: xfconfd/main.c:181
 msgid "Report bugs to http://bugs.xfce.org/\n"
-msgstr "Ақаулықтар жөнінде хабарласыңыз: http://bugs.xfce.org/\n"
+msgstr "Ақаулар туралы http://bugs.xfce.org/ сайтында хабарлаңыз\n"
 
 #: xfconfd/main.c:184
 #, c-format
 msgid "Error parsing options: %s\n"
-msgstr "Опцияларды өндеу қатесі: %s\n"
+msgstr "Опцияларды талдау қатесі: %s\n"
 
 #: xfconfd/xfconf-daemon.c:207
 #, c-format
 msgid "GType transformation failed \"%s\""
-msgstr "GType түрлендіруі сәтсіз \"%s\""
+msgstr "GType түрлендіруі сәтсіз аяқталды: «%s»"
 
 #: xfconfd/xfconf-daemon.c:475
 msgid "No backends could be started"
-msgstr "Бірде-бір бэкендті орындау мүмкін емес"
+msgstr "Бірде-бір бэкендті іске қосу мүмкін болмады"
 
 #. TRANSLATORS: This refers to: "A property has been set"
 #: xfconf-query/main.c:123
@@ -168,11 +168,11 @@ msgstr "орнату"
 #. TRANSLATORS: This refers to: "A property has been reset"
 #: xfconf-query/main.c:138
 msgid "reset"
-msgstr "тастау"
+msgstr "бастапқы күйге келтіру"
 
 #: xfconf-query/main.c:238
 msgid "Possible types:"
-msgstr "Мүмкін түрлер:"
+msgstr "Ықтимал түрлер:"
 
 #: xfconf-query/main.c:355
 #, c-format
@@ -182,22 +182,22 @@ msgstr "Мазмұнын жазу сәтсіз аяқталды: %s"
 #: xfconf-query/main.c:390
 #, c-format
 msgid "Aborted on line %d: corrupted format"
-msgstr "%d-жолда доғарылды: зақымдалған пішім"
+msgstr "%d-жолда тоқтатылды: пішім зақымдалған"
 
 #: xfconf-query/main.c:407 xfconf-query/main.c:438
 #, c-format
 msgid "Aborted on line %d: wrong type %s"
-msgstr "%d-жолда доғарылды: %s қате түрі"
+msgstr "%d-жолда тоқтатылды: «%s» түрі қате"
 
 #: xfconf-query/main.c:416 xfconf-query/main.c:446
 #, c-format
 msgid "Aborted on line %d: type and value do not match"
-msgstr "%d-жолда доғарылды: түрі мен мәні сәйкес келмейді"
+msgstr "%d-жолда тоқтатылды: түрі мен мәні сәйкес келмейді"
 
 #: xfconf-query/main.c:423 xfconf-query/main.c:462
 #, c-format
 msgid "Aborted on line %d: duplicate property %s"
-msgstr "%d-жолда доғарылды: %s қайталанатын қасиеті"
+msgstr "%d-жолда тоқтатылды: «%s» қасиеті қайталанады"
 
 #: xfconf-query/main.c:489
 #, c-format
@@ -211,19 +211,19 @@ msgstr "%2$s арнасындағы %1$s қасиетін орнату сәтс�
 
 #: xfconf-query/main.c:528
 msgid "Version information"
-msgstr "Нұсқа ақпараты"
+msgstr "Нұсқа туралы ақпарат"
 
 #: xfconf-query/main.c:531
 msgid "The channel to query/modify"
-msgstr "Сұрау/өзгерту үшін арна"
+msgstr "Сұрау жіберілетін немесе өзгертілетін арна"
 
 #: xfconf-query/main.c:534
 msgid "The property to query/modify"
-msgstr "Сұрау/өзгерту үшін қасиет"
+msgstr "Мәні сұралатын немесе өзгертілетін қасиет"
 
 #: xfconf-query/main.c:537
 msgid "The new value to set for the property (multiple uses for an array)"
-msgstr "Қасиет үшін орнатылатын жаңа мән (массив үшін бірнеше рет пайдаланылады)"
+msgstr "Қасиеттің жаңа мәні (массив үшін бірнеше рет көрсетіңіз)"
 
 #: xfconf-query/main.c:540
 msgid "List properties (or channels if -c is not specified)"
@@ -233,31 +233,31 @@ msgstr "Қасиеттерді тізіп шығу (-c көрсетілмесе,
 msgid ""
 "Print also the value in combination with -l or -m (use twice to print also "
 "the type)"
-msgstr "-l немесе -m опцияларымен бірге мәнін де басып шығару (түрін де басып шығару үшін екі рет қолданыңыз)"
+msgstr "-l немесе -m опциясымен бірге мәнін де шығару (түрін де шығару үшін екі рет қолданыңыз)"
 
 #: xfconf-query/main.c:546
 msgid "Specify the property value type (multiple uses for an array)"
-msgstr "Қасиет мәнінің түрін көрсету (массив үшін бірнеше рет пайдаланылады)"
+msgstr "Қасиет мәнінің түрін көрсету (массив үшін бірнеше рет көрсетіңіз)"
 
 #: xfconf-query/main.c:549
 msgid "Reset property"
-msgstr "Қасиетті тастау"
+msgstr "Қасиетті бастапқы күйге келтіру"
 
 #: xfconf-query/main.c:552
 msgid "Recursive (use with -r)"
-msgstr "Рекурсивті (-r қоса қолдану)"
+msgstr "Рекурсивті түрде (-r опциясымен бірге қолданыңыз)"
 
 #: xfconf-query/main.c:555
 msgid "Force array even if only one element"
-msgstr "Бір элемент болса да, мәжбүрлі массив ретінде орнату"
+msgstr "Бір ғана элемент болса да, массив ретінде орнату"
 
 #: xfconf-query/main.c:558
 msgid "Invert an existing boolean property"
-msgstr "Бар болып тұрған логикалық мәнді терістеу"
+msgstr "Бар логикалық қасиеттің мәнін инверсиялау"
 
 #: xfconf-query/main.c:561
 msgid "Monitor a channel for property changes"
-msgstr "Арнаны қасиеттердің өзгеруіне бақылау"
+msgstr "Арнадағы қасиеттердің өзгеруін бақылау"
 
 #: xfconf-query/main.c:564
 msgid "List types that can be specified using the --type option"
@@ -267,17 +267,17 @@ msgstr "--type опциясы арқылы көрсетуге болатын т�
 msgid ""
 "Export all or part of the settings to an optional file or standard output, "
 "in a format suitable for the --import option"
-msgstr "Баптаулардың барлығын немесе бір бөлігін міндетті емес файлға немесе стандартты шығысқа, --import опциясына сай келетін пішімде экспорттау"
+msgstr "Баптауларды толық немесе ішінара --import опциясына сай пішімде көрсетілген файлға немесе стандартты шығысқа экспорттау"
 
 #: xfconf-query/main.c:570
 msgid ""
 "Import settings exported using the --export option from an optional file or "
 "standard input"
-msgstr "--export опциясы арқылы экспортталған баптауларды міндетті емес файлдан немесе стандартты кірістен импорттау"
+msgstr "--export опциясымен экспортталған баптауларды көрсетілген файлдан немесе стандартты кірістен импорттау"
 
 #: xfconf-query/main.c:574
 msgid "Create a new property if it does not already exist"
-msgstr "Жоқ болса жаңа қасиетті жасау"
+msgstr "Қасиет жоқ болса, оны жасау"
 
 #: xfconf-query/main.c:589
 msgid "- Xfconf commandline utility"
@@ -286,16 +286,16 @@ msgstr "- Xfconf командалық жол утилитасы"
 #: xfconf-query/main.c:593
 #, c-format
 msgid "Option parsing failed: %s"
-msgstr "Опцияларды талдау сәтсіз: %s"
+msgstr "Опцияларды талдау сәтсіз аяқталды: %s"
 
 #: xfconf-query/main.c:604
 msgid "The Xfce development team. All rights reserved."
-msgstr "Xfce өндіру тобы. Барлық құқықтары қорғалған."
+msgstr "Xfce әзірлеушілер тобы. Барлық құқықтар қорғалған."
 
 #: xfconf-query/main.c:605
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Қателер жөнінде осында хабарласыңыз: <%s>."
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз."
 
 #: xfconf-query/main.c:618
 msgid "No property specified"
@@ -303,7 +303,7 @@ msgstr "Қасиет көрсетілмеген"
 
 #: xfconf-query/main.c:623
 msgid "The property name should start with '/'"
-msgstr "Қасиет аты '/' таңбасынан басталуы тиіс"
+msgstr "Қасиет атауы '/' таңбасынан басталуы керек"
 
 #: xfconf-query/main.c:628
 msgid "--set and --reset options can not be used together"
@@ -320,7 +320,7 @@ msgstr "--export және --import опцияларын бірге қолдан�
 #: xfconf-query/main.c:647
 #, c-format
 msgid "Failed to init libxfconf: %s"
-msgstr "libxfconf іске қосу сәтсіз: %s"
+msgstr "libxfconf кітапханасын іске қосу сәтсіз аяқталды: %s"
 
 #: xfconf-query/main.c:669
 msgid "Channels:"
@@ -329,7 +329,7 @@ msgstr "Арналар:"
 #: xfconf-query/main.c:693
 #, c-format
 msgid "Start monitoring channel \"%s\":"
-msgstr "\"%s\"  арнасын бақылауды бастау:"
+msgstr "«%s» арнасын бақылауды бастау:"
 
 #: xfconf-query/main.c:722 xfconf-query/main.c:826 xfconf-query/main.c:892
 msgid "Failed to set property"
@@ -347,40 +347,40 @@ msgstr "(белгісіз)"
 #: xfconf-query/main.c:745
 #, c-format
 msgid "Value is an array with %d items:"
-msgstr "Мән %d элементі массив болып тұр:"
+msgstr "Мән — %d элементтен тұратын массив:"
 
 #: xfconf-query/main.c:770
 msgid "When creating a new property, the value type must be specified"
-msgstr "Жаңа қасиетті жасаған кезде, оның мәннің түрі көрсетілуі керек"
+msgstr "Жаңа қасиет жасағанда оның мәнінің түрін көрсету керек"
 
 #: xfconf-query/main.c:780
 msgid "Failed to get the existing type for the value"
-msgstr "Мәннің бар болып тұрған түрін анықтау сәтсіз аяқталды"
+msgstr "Мәннің ағымдағы түрін анықтау сәтсіз аяқталды"
 
 #: xfconf-query/main.c:799
 msgid "Unable to determine the type of the value"
-msgstr "Мәннің түрін анықтау сәтсіз аяқталды"
+msgstr "Мәннің түрін анықтау мүмкін емес"
 
 #: xfconf-query/main.c:806
 msgid "A value type must be specified to change an array into a single value"
-msgstr "Массивті бірлік мәнге айналдыру үшін мәннің түрі көрсетілуі керек"
+msgstr "Массивті бір мәнге түрлендіру үшін мәннің түрін көрсету керек"
 
 #: xfconf-query/main.c:818 xfconf-query/main.c:875
 #, c-format
 msgid "Unable to convert \"%s\" to type \"%s\""
-msgstr "\"%s\" жаңа \"%s\" түріне айналдыру мүмкін емес"
+msgstr "«%s» мәнін «%s» түріне түрлендіру мүмкін емес"
 
 #: xfconf-query/main.c:846
 #, c-format
 msgid "There are %d new values, but only %d types could be determined"
-msgstr "Қазір %d жаңа мән бар, бірақ тек %d түрді анықтауға болады"
+msgstr "%d жаңа мән бар, бірақ тек %d түрді анықтау мүмкін болды"
 
 #: xfconf-query/main.c:866
 #, c-format
 msgid "Unable to determine type of value at index %d"
-msgstr "%d орнында тұрған мәннің түрін анықтау мүмкін емес"
+msgstr "Индексі %d болатын мәннің түрін анықтау мүмкін емес"
 
 #: xfconf-query/main.c:917
 #, c-format
 msgid "Channel \"%s\" contains no properties"
-msgstr "\"%s\" арнасында қасиеттер жоқ"
+msgstr "«%s» арнасында қасиеттер жоқ"
