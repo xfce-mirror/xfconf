@@ -175,7 +175,7 @@ msgstr "ponastavi"
 
 #: xfconf-query/main.c:238
 msgid "Possible types:"
-msgstr ""
+msgstr "Možne vrste vrednosti:"
 
 #: xfconf-query/main.c:355
 #, c-format
