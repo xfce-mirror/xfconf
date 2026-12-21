@@ -31,7 +31,7 @@ msgstr "Lastnost \"%s\" ne obstaja na kanalu \"%s\""
 
 #: xfconf/xfconf-cache.c:1056
 msgid "Failed to make ResetProperty DBus call"
-msgstr "DBus klic ResetProperty ni uspel."
+msgstr "DBus klic ResetProperty ni uspel"
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:266
 #, c-format
@@ -51,7 +51,7 @@ msgstr "Kanala \"%s\":%s ni bilo mogoče odstraniti"
 #: xfconfd/xfconf-backend-perchannel-xml.c:1314
 #, c-format
 msgid "Invalid type for <property>: \"%s\""
-msgstr "Napačna vrsta za <property>:\"%s\""
+msgstr "Napačna vrsta za <property>: \"%s\""
 
 #: xfconfd/xfconf-backend-perchannel-xml.c:1331
 #: xfconfd/xfconf-backend-perchannel-xml.c:1409
@@ -180,37 +180,37 @@ msgstr "Možne vrste vrednosti:"
 #: xfconf-query/main.c:355
 #, c-format
 msgid "Failed to write contents: %s"
-msgstr ""
+msgstr "Pisanje vsebine ni uspelo: %s"
 
 #: xfconf-query/main.c:390
 #, c-format
 msgid "Aborted on line %d: corrupted format"
-msgstr ""
+msgstr "Prekinjeno na vrstici %d: poškodovan format"
 
 #: xfconf-query/main.c:407 xfconf-query/main.c:438
 #, c-format
 msgid "Aborted on line %d: wrong type %s"
-msgstr ""
+msgstr "Prekinjeno na vrstici %d: napačna vrsta %s"
 
 #: xfconf-query/main.c:416 xfconf-query/main.c:446
 #, c-format
 msgid "Aborted on line %d: type and value do not match"
-msgstr ""
+msgstr "Prekinjeno na vrstici %d: vrsta in vrednost se ne ujemata"
 
 #: xfconf-query/main.c:423 xfconf-query/main.c:462
 #, c-format
 msgid "Aborted on line %d: duplicate property %s"
-msgstr ""
+msgstr "Prekinjeno na vrstici %d: podvojena lastnost %s"
 
 #: xfconf-query/main.c:489
 #, c-format
 msgid "Failed to read contents: %s"
-msgstr ""
+msgstr "Branje vsebine ni uspelo: %s"
 
 #: xfconf-query/main.c:515
 #, c-format
 msgid "Failed to set property %s in channel %s"
-msgstr ""
+msgstr "Ni bilo mogoče nastaviti lastnosti %s v kanalu %s"
 
 #: xfconf-query/main.c:528
 msgid "Version information"
@@ -332,7 +332,7 @@ msgstr "Kanali:"
 #: xfconf-query/main.c:693
 #, c-format
 msgid "Start monitoring channel \"%s\":"
-msgstr "Prični opazovati kanal \"%s\""
+msgstr "Prični opazovati kanal \"%s\":"
 
 #: xfconf-query/main.c:722 xfconf-query/main.c:826 xfconf-query/main.c:892
 msgid "Failed to set property"
@@ -354,24 +354,24 @@ msgstr "Vrednost je polje z %d elementi:"
 
 #: xfconf-query/main.c:770
 msgid "When creating a new property, the value type must be specified"
-msgstr "Ob kreaciji nove lastnosti morate določiti tip vrednosti."
+msgstr "Ob kreaciji nove lastnosti morate določiti vrsto vrednosti"
 
 #: xfconf-query/main.c:780
 msgid "Failed to get the existing type for the value"
-msgstr "Obstoječe vrste vrednosti ni bilo mogoče pridobiti."
+msgstr "Obstoječe vrste vrednosti ni bilo mogoče pridobiti"
 
 #: xfconf-query/main.c:799
 msgid "Unable to determine the type of the value"
-msgstr "Ne moremo določiti tipa  vrednosti"
+msgstr "Ne moremo določiti vrste vrednosti"
 
 #: xfconf-query/main.c:806
 msgid "A value type must be specified to change an array into a single value"
-msgstr "Vrsta vrednosti mora biti podana, da bi spremenili polje v posamično vrednost."
+msgstr "Vrsta vrednosti mora biti podana, da bi spremenili polje v posamično vrednost"
 
 #: xfconf-query/main.c:818 xfconf-query/main.c:875
 #, c-format
 msgid "Unable to convert \"%s\" to type \"%s\""
-msgstr "\"%s\" ni mogoče pretvoriti v tip \"%s\""
+msgstr "\"%s\" ni mogoče pretvoriti v vrsto \"%s\""
 
 #: xfconf-query/main.c:846
 #, c-format
