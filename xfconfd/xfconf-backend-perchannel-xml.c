@@ -1952,10 +1952,10 @@ xfconf_backend_perchannel_xml_flush_channel(XfconfBackendPerchannelXml *xbpx,
 
 #ifdef HAVE_REALPATH
     if (g_file_test(filename, G_FILE_TEST_IS_SYMLINK)) {
-        char real_filename[PATH_MAX];
-        if (realpath(filename, real_filename) != NULL) {
+        char *real_filename = realpath(filename, NULL);
+        if (real_filename != NULL) {
             g_free(filename);
-            filename = g_strdup(real_filename);
+            filename = real_filename;
         }
     }
 #endif
