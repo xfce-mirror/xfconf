@@ -1,0 +1,387 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfconf.master package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfconf\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-06-02 13:02+0200\n"
+"PO-Revision-Date: 2013-07-02 20:48+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfconf/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: xfconf/xfconf-cache.c:831 xfconfd/xfconf-backend-perchannel-xml.c:382
+#: xfconfd/xfconf-backend-perchannel-xml.c:467
+#: xfconfd/xfconf-backend-perchannel-xml.c:631
+#: xfconfd/xfconf-backend-perchannel-xml.c:653 xfconf-query/main.c:710
+#, c-format
+msgid "Property \"%s\" does not exist on channel \"%s\""
+msgstr "Eco \"%s\" ne ekzistas en kanalo \"%s\""
+
+#: xfconf/xfconf-cache.c:1056
+msgid "Failed to make ResetProperty DBus call"
+msgstr "Ne sukcesis fari la DBus-vokon ResetProperty"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:266
+#, c-format
+msgid "Unable to create configuration directory \"%s\""
+msgstr "Ne eblas krei la agordan dosierujon \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:311 xfconfd/xfconf-daemon.c:156
+#, c-format
+msgid "Permission denied while modifying property \"%s\" on channel \"%s\""
+msgstr "Permeso rifuzita dum modifado de eco \"%s\" en kanalo \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:597
+#, c-format
+msgid "Unable to remove channel \"%s\": %s"
+msgstr "Ne eblas forigi la kanalon \"%s\": %s"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1314
+#, c-format
+msgid "Invalid type for <property>: \"%s\""
+msgstr "Nevalida tipo por <property>: \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1331
+#: xfconfd/xfconf-backend-perchannel-xml.c:1409
+#, c-format
+msgid "Unable to parse value of type \"%s\" from \"%s\""
+msgstr "Ne eblas sintakse analizi valoron de tipo \"%s\" el \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1389
+msgid "The type attribute of <value> cannot be an array"
+msgstr "La atributo \"type\" de <value> ne povas esti tabelo"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1398
+#, c-format
+msgid "Invalid type for <value>: \"%s\""
+msgstr "Nevalida tipo por <value>: \"%s\""
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:1677
+#: xfconfd/xfconf-backend-perchannel-xml.c:1940
+#, c-format
+msgid "Channel \"%s\" does not exist"
+msgstr "La kanalo \"%s\" ne ekzistas"
+
+#: xfconfd/xfconf-backend-perchannel-xml.c:2011
+#, c-format
+msgid "Unable to write channel \"%s\": %s"
+msgstr "Ne eblas skribi la kanalon \"%s\": %s"
+
+#: xfconfd/xfconf-backend-factory.c:74
+#, c-format
+msgid "Unable to find Xfconf backend of type \"%s\""
+msgstr "Ne eblas trovi internan modulon de Xfconf kun tipo \"%s\""
+
+#: xfconfd/xfconf-backend.c:93
+msgid "Property names must start with a '/' character"
+msgstr "Nomoj de ecoj devas komenciĝi per la signo '/'"
+
+#: xfconfd/xfconf-backend.c:102
+msgid "The root element ('/') is not a valid property name"
+msgstr "La radika elemento ('/') ne estas valida nomo de eco"
+
+#: xfconfd/xfconf-backend.c:117
+msgid ""
+"Property names can only include the ASCII characters A-Z, a-z, 0-9, '_', "
+"'-', ':', '.', ',', '[', ']', '{', '}', '<' and '>', as well as '/' as a "
+"separator"
+msgstr "Nomoj de ecoj povas enhavi nur la ASCII-signojn A-Z, a-z, 0-9, '_', '-', ':', '.', ',', '[', ']', '{', '}', '<' kaj '>', kaj ankaŭ '/' kiel disigilon"
+
+#: xfconfd/xfconf-backend.c:126
+msgid "Property names cannot have two or more consecutive '/' characters"
+msgstr "Nomoj de ecoj ne povas havi du aŭ pliajn sinsekvajn signojn '/'"
+
+#: xfconfd/xfconf-backend.c:137
+msgid "Property names cannot end with a '/' character"
+msgstr "Nomoj de ecoj ne povas finiĝi per la signo '/'"
+
+#: xfconfd/xfconf-backend.c:154
+msgid "Channel name cannot be an empty string"
+msgstr "Nomo de kanalo ne povas esti malplena signoĉeno"
+
+#: xfconfd/xfconf-backend.c:169
+msgid ""
+"Channel names can only include the ASCII characters A-Z, a-z, 0-9, '{', '}',"
+" '|', ']', '[', ':', ',', '.', '_', and '-'"
+msgstr "Nomoj de kanaloj povas enhavi nur la ASCII-signojn A-Z, a-z, 0-9, '{', '}', '|', ']', '[', ':', ',', '.', '_' kaj '-'"
+
+#: xfconfd/xfconf-backend.c:402
+msgid ""
+"The property name can only be empty or \"/\" if a recursive reset was "
+"specified"
+msgstr "La nomo de eco povas esti malplena aŭ \"/\" nur se oni petis rikuran restarigon"
+
+#: xfconfd/main.c:148
+msgid "Prints the xfconfd version."
+msgstr "Montras la version de xfconfd."
+
+#: xfconfd/main.c:150
+msgid ""
+"Configuration backends to use.  The first backend specified is opened "
+"read/write; the others, read-only."
+msgstr "Internaj moduloj de agordoj uzotaj.  La unua indikita modulo estas malfermata por legado kaj skribado; la aliaj nur por legado."
+
+#: xfconfd/main.c:154
+msgid "Fork into background after starting; only useful for testing purposes"
+msgstr "Forki al la fono post lanĉo; utila nur por testado"
+
+#: xfconfd/main.c:174
+msgid "Xfce Configuration Daemon"
+msgstr "Agorda Demono de Xfce"
+
+#: xfconfd/main.c:179
+msgid "Xfce configuration daemon"
+msgstr "Agorda demono de Xfce"
+
+#: xfconfd/main.c:181
+msgid "Report bugs to http://bugs.xfce.org/\n"
+msgstr "Raportu cimojn al http://bugs.xfce.org/\n"
+
+#: xfconfd/main.c:184
+#, c-format
+msgid "Error parsing options: %s\n"
+msgstr "Eraro dum analizo de opcioj: %s\n"
+
+#: xfconfd/xfconf-daemon.c:207
+#, c-format
+msgid "GType transformation failed \"%s\""
+msgstr "Transformo de GType ne sukcesis \"%s\""
+
+#: xfconfd/xfconf-daemon.c:475
+msgid "No backends could be started"
+msgstr "Neniu interna modulo povis esti lanĉita"
+
+#. TRANSLATORS: This refers to: "A property has been set"
+#: xfconf-query/main.c:123
+msgid "set"
+msgstr "agordita"
+
+#. TRANSLATORS: This refers to: "A property has been reset"
+#: xfconf-query/main.c:138
+msgid "reset"
+msgstr "restarigita"
+
+#: xfconf-query/main.c:238
+msgid "Possible types:"
+msgstr "Eblaj tipoj:"
+
+#: xfconf-query/main.c:355
+#, c-format
+msgid "Failed to write contents: %s"
+msgstr "Ne sukcesis skribi la enhavon: %s"
+
+#: xfconf-query/main.c:390
+#, c-format
+msgid "Aborted on line %d: corrupted format"
+msgstr "Ĉesigita ĉe linio %d: difektita formato"
+
+#: xfconf-query/main.c:407 xfconf-query/main.c:438
+#, c-format
+msgid "Aborted on line %d: wrong type %s"
+msgstr "Ĉesigita ĉe linio %d: malĝusta tipo %s"
+
+#: xfconf-query/main.c:416 xfconf-query/main.c:446
+#, c-format
+msgid "Aborted on line %d: type and value do not match"
+msgstr "Ĉesigita ĉe linio %d: tipo kaj valoro ne kongruas"
+
+#: xfconf-query/main.c:423 xfconf-query/main.c:462
+#, c-format
+msgid "Aborted on line %d: duplicate property %s"
+msgstr "Ĉesigita ĉe linio %d: duobla eco %s"
+
+#: xfconf-query/main.c:489
+#, c-format
+msgid "Failed to read contents: %s"
+msgstr "Ne sukcesis legi la enhavon: %s"
+
+#: xfconf-query/main.c:515
+#, c-format
+msgid "Failed to set property %s in channel %s"
+msgstr "Ne sukcesis agordi la econ %s en kanalo %s"
+
+#: xfconf-query/main.c:528
+msgid "Version information"
+msgstr "Versiaj Informoj"
+
+#: xfconf-query/main.c:531
+msgid "The channel to query/modify"
+msgstr "La kanalo informpetota aŭ modifota"
+
+#: xfconf-query/main.c:534
+msgid "The property to query/modify"
+msgstr "La eco informpetota aŭ modifota"
+
+#: xfconf-query/main.c:537
+msgid "The new value to set for the property (multiple uses for an array)"
+msgstr "La nova valoro de la eco (uzu plurfoje por tabelo)"
+
+#: xfconf-query/main.c:540
+msgid "List properties (or channels if -c is not specified)"
+msgstr "Listigi ecojn (aŭ kanalojn, se -c ne estas indikita)"
+
+#: xfconf-query/main.c:543
+msgid ""
+"Print also the value in combination with -l or -m (use twice to print also "
+"the type)"
+msgstr "Montri ankaŭ la valoron kune kun -l aŭ -m (uzu dufoje por montri ankaŭ la tipon)"
+
+#: xfconf-query/main.c:546
+msgid "Specify the property value type (multiple uses for an array)"
+msgstr "Indiki la tipon de la valoro de la eco (uzu plurfoje por tabelo)"
+
+#: xfconf-query/main.c:549
+msgid "Reset property"
+msgstr "Restarigi la econ"
+
+#: xfconf-query/main.c:552
+msgid "Recursive (use with -r)"
+msgstr "Rikure (uzu kun -r)"
+
+#: xfconf-query/main.c:555
+msgid "Force array even if only one element"
+msgstr "Devigi tabelon, eĉ se estas nur unu elemento"
+
+#: xfconf-query/main.c:558
+msgid "Invert an existing boolean property"
+msgstr "Inversigi ekzistantan bulean econ"
+
+#: xfconf-query/main.c:561
+msgid "Monitor a channel for property changes"
+msgstr "Observi kanalon pri ŝanĝoj de ecoj"
+
+#: xfconf-query/main.c:564
+msgid "List types that can be specified using the --type option"
+msgstr "Listigi tipojn indikeblajn per la opcio --type"
+
+#: xfconf-query/main.c:567
+msgid ""
+"Export all or part of the settings to an optional file or standard output, "
+"in a format suitable for the --import option"
+msgstr "Eksporti ĉiujn aŭ kelkajn agordojn al nedeviga dosiero aŭ ĉefeligujo, en formato taŭga por la opcio --import"
+
+#: xfconf-query/main.c:570
+msgid ""
+"Import settings exported using the --export option from an optional file or "
+"standard input"
+msgstr "Importi agordojn, eksportitajn per la opcio --export, el nedeviga dosiero aŭ ĉefenigujo"
+
+#: xfconf-query/main.c:574
+msgid "Create a new property if it does not already exist"
+msgstr "Krei novan econ, se ĝi ankoraŭ ne ekzistas"
+
+#: xfconf-query/main.c:589
+msgid "- Xfconf commandline utility"
+msgstr "- komandlinia ilo de Xfconf"
+
+#: xfconf-query/main.c:593
+#, c-format
+msgid "Option parsing failed: %s"
+msgstr "Analizo de opcioj ne sukcesis: %s"
+
+#: xfconf-query/main.c:604
+msgid "The Xfce development team. All rights reserved."
+msgstr "La programada skipo de Xfce. Ĉiuj rajtoj rezervitaj."
+
+#: xfconf-query/main.c:605
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Bonvolu raporti cimojn al <%s>."
+
+#: xfconf-query/main.c:618
+msgid "No property specified"
+msgstr "Neniu eco indikita"
+
+#: xfconf-query/main.c:623
+msgid "The property name should start with '/'"
+msgstr "La nomo de eco devas komenciĝi per '/'"
+
+#: xfconf-query/main.c:628
+msgid "--set and --reset options can not be used together"
+msgstr "La opcioj --set kaj --reset ne povas esti uzataj kune"
+
+#: xfconf-query/main.c:633
+msgid "--set and --reset options can not be used together with --list"
+msgstr "La opcioj --set kaj --reset ne povas esti uzataj kune kun --list"
+
+#: xfconf-query/main.c:638
+msgid "--export and --import options can not be used together"
+msgstr "La opcioj --export kaj --import ne povas esti uzataj kune"
+
+#: xfconf-query/main.c:647
+#, c-format
+msgid "Failed to init libxfconf: %s"
+msgstr "Ne sukcesis pravalorizi libxfconf: %s"
+
+#: xfconf-query/main.c:669
+msgid "Channels:"
+msgstr "Kanaloj:"
+
+#: xfconf-query/main.c:693
+#, c-format
+msgid "Start monitoring channel \"%s\":"
+msgstr "Komenco de observado de kanalo \"%s\":"
+
+#: xfconf-query/main.c:722 xfconf-query/main.c:826 xfconf-query/main.c:892
+msgid "Failed to set property"
+msgstr "Ne sukcesis agordi la econ"
+
+#: xfconf-query/main.c:725
+msgid "--toggle only works with boolean values"
+msgstr "--toggle funkcias nur kun buleaj valoroj"
+
+#: xfconf-query/main.c:735 xfconf-query/main.c:737 xfconf-query/main.c:755
+#: xfconf-query/main.c:757
+msgid "(unknown)"
+msgstr "(nekonata)"
+
+#: xfconf-query/main.c:745
+#, c-format
+msgid "Value is an array with %d items:"
+msgstr "La valoro estas tabelo kun %d elementoj:"
+
+#: xfconf-query/main.c:770
+msgid "When creating a new property, the value type must be specified"
+msgstr "Dum kreado de nova eco, oni devas indiki la tipon de la valoro"
+
+#: xfconf-query/main.c:780
+msgid "Failed to get the existing type for the value"
+msgstr "Ne sukcesis akiri la ekzistantan tipon de la valoro"
+
+#: xfconf-query/main.c:799
+msgid "Unable to determine the type of the value"
+msgstr "Ne eblas determini la tipon de la valoro"
+
+#: xfconf-query/main.c:806
+msgid "A value type must be specified to change an array into a single value"
+msgstr "Oni devas indiki tipon de valoro por ŝanĝi tabelon al unuopa valoro"
+
+#: xfconf-query/main.c:818 xfconf-query/main.c:875
+#, c-format
+msgid "Unable to convert \"%s\" to type \"%s\""
+msgstr "Ne eblas konverti \"%s\" al tipo \"%s\""
+
+#: xfconf-query/main.c:846
+#, c-format
+msgid "There are %d new values, but only %d types could be determined"
+msgstr "Estas %d novaj valoroj, sed eblis determini nur %d tipojn"
+
+#: xfconf-query/main.c:866
+#, c-format
+msgid "Unable to determine type of value at index %d"
+msgstr "Ne eblas determini la tipon de la valoro ĉe indekso %d"
+
+#: xfconf-query/main.c:917
+#, c-format
+msgid "Channel \"%s\" contains no properties"
+msgstr "La kanalo \"%s\" enhavas neniujn ecojn"
